@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.verify/
+*.tgz
+npm-debug.log*

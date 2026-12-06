@@ -1,0 +1,3 @@
+- insert:
+    - id: sidebar-fold
+      name: dsh-plugin-sidebar-fold

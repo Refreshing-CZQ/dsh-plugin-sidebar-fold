@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sidebar Fold",
+    "description": "Collapses every plugin sidebar entry into one row so the session list gets its vertical space back; click once to expand again."
+  }
+}
